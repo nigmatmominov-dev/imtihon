@@ -1,0 +1,424 @@
+*{
+    margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+.head{
+    display: flex;
+gap: 15px;
+justify-content: center;
+gap: 150px;
+margin-top: 20px;
+}
+
+
+.text{
+    font-family:  'Sans', sans-serif;
+font-weight: 600;
+font-size: 24px;
+font-weight: 450;
+color: rgba(222, 46, 84, 1);
+display: flex;
+
+align-items: center;
+
+
+
+}
+
+
+.tex{
+        font-family:  'Sans', sans-serif;
+font-weight: 600;
+font-size: 16px;
+font-weight: 450;
+color: rgba(222, 46, 84, 1);
+display: flex;
+
+align-items: center;
+}
+
+
+.te{
+           font-family:  'Sans', sans-serif;
+font-weight: 600;
+font-size: 16px;
+font-weight: 450;
+color: rgb(0, 0, 0);
+display: flex;
+
+align-items: center; 
+}
+
+
+.texr{
+            font-family:  'Inter', sans-serif;
+font-weight: 600;
+font-size: 14px;
+font-weight: 550;
+color: rgba(222, 46, 84, 1);
+display: flex;
+border: 1px solid rgba(222, 46, 84, 1) ;
+border-radius: 7px;
+align-items: center;
+width: 189px;
+text-align: center;
+display: flex;
+justify-content: center;
+height: 50px;
+}
+
+
+.b{
+    display: flex;
+    gap: 20px;
+}
+
+
+
+.container2{
+    background-image: url(./img/image\ 4\ \(1\).png);
+    width: 100%;
+    height: 500px;
+     background-repeat: no-repeat;
+    background-size: cover;
+margin-top: 30px;
+
+}
+
+
+
+
+.yozuv{
+    font-family:  'Sans' , sans-serif;
+font-weight: 700;
+font-size: 36px;
+padding-top: 150px;
+color: azure;
+padding-left: 200px;
+}
+
+
+
+.big{
+  display: flex;
+}
+
+
+.ter{
+                font-family:  'Inter', sans-serif;
+font-weight: 600;
+font-size: 14px;
+font-weight: 550;
+background-color: rgba(222, 46, 84, 1);
+display: flex;
+border: 1px solid rgba(222, 46, 84, 1) ;
+border-radius: 7px;
+align-items: center;
+width: 189px;
+text-align: center;
+height: 50px;
+display: flex;
+justify-content: center;
+margin-top: 50px;
+margin-left: 200px;
+color: white;
+}
+
+.container2{
+    display: flex;
+
+}
+
+
+
+
+
+.imggg{
+    margin-left: 150px;
+}
+
+
+
+
+.text3{
+    font-family: "Inter" , sans-serif;
+font-weight: 700;
+font-size: 36px;
+display: flex;
+justify-content: center;
+margin-top: 70px;
+}
+
+
+
+.nmadir{
+    display: flex;
+    margin-top: 70px;
+}
+
+
+.uzun{
+    margin-left: 100px;
+}
+
+
+.kich{
+    display: flex;
+    font-family: 'Inter', sans-serif;
+font-weight: 700;
+font-size: 24px;
+margin-left: 100px;
+
+}
+
+
+.uzun{
+    margin-top: 30px;
+    font-family: 'Inter', sans-serif;
+font-weight: 400;
+font-size: 16px;
+color: rgba(68, 68, 68, 1);
+
+}
+
+.kich{
+    margin-top: 20px;
+}
+
+
+
+.nmadir{
+    display: flex;
+    justify-content: center;
+    margin-right: 110px;
+}
+
+
+.imh{
+    margin-left: 100px;
+}
+
+
+
+
+.footer{
+    background-color: rgba(14, 180, 193, 1);
+    width: 100%;
+    height: 670px;
+}
+
+
+
+.end{
+    font-family: 'Inter' , sans-serif;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 64px;
+padding-top: 90px;
+text-align: center;
+
+}
+
+
+
+.map{
+    width: 513px;
+height: 331px;
+
+border-radius: 10px;
+
+}
+
+
+.first{
+    width: 440px;
+height: 39.10548400878906px;
+border-radius: 5px;
+    font-family: 'Inter' , sans-serif;
+}
+
+
+
+
+.input{
+    width: 540px;
+
+border-radius: 10px;
+background: rgba(255, 255, 255, 1);
+
+
+}
+
+
+.map{
+    display: flex;
+    margin-left: 17%;
+    gap: 40px;
+}
+
+
+
+
+.input{
+  margin-bottom: 10px; 
+  border: 1px solid #333;
+  padding: 10px;
+  font-family: 'Inter', sans-serif;
+font-weight: 600;
+font-size: 14px;
+
+
+}
+
+.first{
+      margin-bottom: 10px; 
+  border: 1px solid #333;
+  padding: 10px;
+  padding-left: 30px;
+  font-weight: bold;
+ 
+}
+
+.firstt{
+         margin-bottom: 10px; 
+  border: 1px solid #333;
+  padding: 10px;
+  background-color:rgba(56, 204, 139, 1) ;
+  padding-left: 30px;
+    width: 440px;
+height: 39.10548400878906px;
+border-radius: 5px;;
+    font-family: 'Inter' , sans-serif;
+color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.input{
+   padding-top: 40px;
+  font-family: 'Inter', sans-serif;
+  font-weight: bold;
+}
+
+
+.map{
+    margin-top: 90px;
+    
+}
+
+
+
+.oxiri{
+    background-color: rgba(34, 34, 34, 1);
+    width: 100%;
+    height: 98px;
+}
+
+
+
+
+.ox{
+    display: flex;
+    gap: 20px;
+}
+
+
+
+.c{
+    display: flex;
+    gap: 20px;
+}
+
+
+.x{
+    font-family: 'Inter' ,sans-serif;
+font-weight: 700;
+font-size: 14px;
+color: rgba(222, 46, 84, 1);
+
+}
+
+.d{
+        font-family: 'Inter' ,sans-serif;
+font-weight: 700;
+font-size: 14px;
+color: white;
+}
+
+
+
+.a{
+        font-family: 'Inter' ,sans-serif;
+font-weight: 700;
+font-size: 14px;
+color: white;
+}
+
+
+
+.en{
+    display: flex;
+}
+
+.en{
+       display: flex;
+gap: 15px;
+justify-content: end;
+gap: 60px;
+margin-top: 20px; 
+margin-left: 900px;
+}
+
+
+
+
+
+.i{
+   
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+.oxiri{
+    display: flex;
+    align-items: center;
+}
+
+
+.container3{
+    margin-top: 50px;
+    margin-bottom: 200px;
+}
+
+
+
+.i{
+    margin-left: 150px;
+}
+
+
+
+.en{
+    margin-left: 800px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
